@@ -1,0 +1,8 @@
+C:\Users\babym\Desktop\tareas\github\Garaje\Garaje\Garaje\bin\Debug\Garaje.exe.config
+C:\Users\babym\Desktop\tareas\github\Garaje\Garaje\Garaje\bin\Debug\Garaje.exe
+C:\Users\babym\Desktop\tareas\github\Garaje\Garaje\Garaje\bin\Debug\Garaje.pdb
+C:\Users\babym\Desktop\tareas\github\Garaje\Garaje\Garaje\obj\Debug\Garaje.csproj.AssemblyReference.cache
+C:\Users\babym\Desktop\tareas\github\Garaje\Garaje\Garaje\obj\Debug\Garaje.csproj.CoreCompileInputs.cache
+C:\Users\babym\Desktop\tareas\github\Garaje\Garaje\Garaje\obj\Debug\Garaje.exe
+C:\Users\babym\Desktop\tareas\github\Garaje\Garaje\Garaje\obj\Debug\Garaje.pdb
+C:\Users\babym\Desktop\tareas\github\Garaje\Garaje\Garaje\obj\Debug\Garaje.exe.config
